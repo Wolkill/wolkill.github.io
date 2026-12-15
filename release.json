@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "version": "0.29.2",
-  "assets": 575,
-  "build": "ed2052f026c37a1e6034c269b528cea068e950c580cb2fa69453068077258e70",
-  "entry": "/builds/0.29.2-575-ed2052f026c37a1e/index.html",
+  "version": "0.30.0",
+  "assets": 581,
+  "build": "eba53ae4abe2f3ef16a397a4dee56c8edb08c48f7b10ad1d726eecf8472e759a",
+  "entry": "/builds/0.30.0-581-eba53ae4abe2f3ef/index.html",
   "files": {
     "entry": {
-      "path": "builds/0.29.2-575-ed2052f026c37a1e/index.html",
-      "sha256": "d56c23559f3e34e486e7733f991cf8f4dbf7a3784b9f83afdbf23e14d21d4737",
-      "integrity": "sha256-1WwjVZ8+NOSG53M/mRz49Nv3o3hLn4Ov2/I+FNIdRzc=",
-      "brotli_sha256": "ef0e031bfd74c84f17033acd9eac169c1937ce4631994d40359f27d88458d1ac",
-      "brotli_integrity": "sha256-7w4DG/10yE8XAzrNnqwWnBk3zkYxmU1ANZ8n2IRY0aw="
+      "path": "builds/0.30.0-581-eba53ae4abe2f3ef/index.html",
+      "sha256": "b9c907848152bef247c8b01894debc1d4114707e4a6f8351461ceadd4fb5d514",
+      "integrity": "sha256-uckHhIFSvvJHyLAYlN68HUEUcH5Kb4NRRhzq3U+11RQ=",
+      "brotli_sha256": "42f16bf6265cb712f57d0c92c950f569948cd6211b133eff1057abfd7fdce808",
+      "brotli_integrity": "sha256-QvFr9iZctxL1fQySyVD1aZSM1iEbEz7/EFer/X/c6Ag="
     },
     "javascript": {
-      "path": "assets/app-067d8451783cfb8c9116d09d4fcae4ba17d072b05f28c0a480758dff1478d522.js",
-      "sha256": "067d8451783cfb8c9116d09d4fcae4ba17d072b05f28c0a480758dff1478d522",
-      "integrity": "sha256-Bn2EUXg8+4yRFtCdT8rkuhfQcrBfKMCkgHWN/xR41SI=",
-      "brotli_sha256": "49e3991bf233cdf813ac666e8e24801458c251bd0411013b0f99aa8b113c1009",
-      "brotli_integrity": "sha256-SeOZG/IzzfgTrGZujiSAFFjCUb0EEQE7D5mqixE8EAk="
+      "path": "assets/app-61b1f2dfd20321875b33dba101e773ba5e9dd2a0bc806003438ebfedc1470397.js",
+      "sha256": "61b1f2dfd20321875b33dba101e773ba5e9dd2a0bc806003438ebfedc1470397",
+      "integrity": "sha256-YbHy39IDIYdbM9uhAedzul6d0qC8gGADQ46/7cFHA5c=",
+      "brotli_sha256": "03423c7141fe3eda0c362acc59052262e2bb0c3889e3d79b9608f7144ce44929",
+      "brotli_integrity": "sha256-A0I8cUH+PtoMNirMWQUiYuK7DDiJ49eblgj3FEzkSSk="
     },
     "stylesheet": {
-      "path": "assets/app-51d809f9ce00c08aad9c58852490759c8a5c4e7d4e1bd13088647228660488f8.css",
-      "sha256": "51d809f9ce00c08aad9c58852490759c8a5c4e7d4e1bd13088647228660488f8",
-      "integrity": "sha256-UdgJ+c4AwIqtnFiFJJB1nIpcTn1OG9EwiGRyKGYEiPg=",
-      "brotli_sha256": "97854a33ff20dd5cd61632d9487c40f9613675d17d5210147b4a26ce9762fb8a",
-      "brotli_integrity": "sha256-l4VKM/8g3VzWFjLZSHxA+WE2ddF9UhAUe0omzpdi+4o="
+      "path": "assets/app-91e064710304cc5a7ddf61193575dbe79044f790894cd2c6bfb08c1d2548a796.css",
+      "sha256": "91e064710304cc5a7ddf61193575dbe79044f790894cd2c6bfb08c1d2548a796",
+      "integrity": "sha256-keBkcQMEzFp932EZNXXb55BE95CJTNLGv7CMHSVIp5Y=",
+      "brotli_sha256": "69b60dadb12ff86adb1fb1528ba3926a8dc8f3eeeb9d2313552d303a698a5d91",
+      "brotli_integrity": "sha256-abYNrbEv+GrbH7FSi6OSao3I8+7rnSMTVS0wOmmKXZE="
     }
   }
 }
